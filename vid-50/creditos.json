@@ -1,0 +1,550 @@
+{
+ "vid": "VID-50",
+ "slug": "vid-50",
+ "title": "Bill Walton Said Sabonis Had Larry Bird's Skills. The NBA Got Him at 30",
+ "youtube_url": "",
+ "updated": "2027-01-02",
+ "music": [
+  {
+   "title": "Despair and Triumph",
+   "artist": "Kevin MacLeod",
+   "source": "incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit_lines": [
+    "\"Despair and Triumph\" Kevin MacLeod (incompetech.com)",
+    "Licensed under Creative Commons: By Attribution 4.0",
+    "https://creativecommons.org/licenses/by/4.0/"
+   ]
+  },
+  {
+   "title": "Long Note Two",
+   "artist": "Kevin MacLeod",
+   "source": "incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit_lines": [
+    "\"Long Note Two\" Kevin MacLeod (incompetech.com)",
+    "Licensed under Creative Commons: By Attribution 4.0",
+    "https://creativecommons.org/licenses/by/4.0/"
+   ]
+  },
+  {
+   "title": "Lightless Dawn",
+   "artist": "Kevin MacLeod",
+   "source": "incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit_lines": [
+    "\"Lightless Dawn\" Kevin MacLeod (incompetech.com)",
+    "Licensed under Creative Commons: By Attribution 4.0",
+    "https://creativecommons.org/licenses/by/4.0/"
+   ]
+  },
+  {
+   "title": "Long Note Four",
+   "artist": "Kevin MacLeod",
+   "source": "incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit_lines": [
+    "\"Long Note Four\" Kevin MacLeod (incompetech.com)",
+    "Licensed under Creative Commons: By Attribution 4.0",
+    "https://creativecommons.org/licenses/by/4.0/"
+   ]
+  },
+  {
+   "title": "Heartbreaking",
+   "artist": "Kevin MacLeod",
+   "source": "incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit_lines": [
+    "\"Heartbreaking\" Kevin MacLeod (incompetech.com)",
+    "Licensed under Creative Commons: By Attribution 4.0",
+    "https://creativecommons.org/licenses/by/4.0/"
+   ]
+  }
+ ],
+ "music_note": "Music was edited for this video: levels adjusted, ducked under the narration, crossfaded between tracks, faded at the end and cut to the length of the video.",
+ "cc": [
+  {
+   "title": "Basketball Hall of Fame, Springfield MA",
+   "author": "John Phelan",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Basketball_Hall_of_Fame,_Springfield_MA.jpg"
+  },
+  {
+   "title": "Domantas Sabonis by Augustas Didzgalvis",
+   "author": "Augustas Didžgalvis",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Domantas_Sabonis_by_Augustas_Didzgalvis.jpg"
+  },
+  {
+   "title": "Larry Bird Lipofsky (high quality)",
+   "author": "Steve Lipofsky www.Basketballphoto.com",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Larry_Bird_Lipofsky_(high_quality).jpg"
+  },
+  {
+   "title": "Bill Walton 2022",
+   "author": "Erik Drost",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bill_Walton_2022.jpg"
+  },
+  {
+   "title": "Moscow March 1986 --009",
+   "author": "Zinneke",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Moscow_March_1986_--009.jpg"
+  },
+  {
+   "title": "Bill Walton 8-26-08",
+   "author": "JAYZWELLING",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bill_Walton_8-26-08.JPG"
+  },
+  {
+   "title": "Aerial view of Los Angeles Memorial Coliseum, 1987",
+   "author": "Thomas Kelsey, Los Angeles Times",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Los_Angeles_Memorial_Coliseum,_1987.jpg"
+  },
+  {
+   "title": "Moscow March 1986 --013",
+   "author": "Zinneke",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Moscow_March_1986_--013.jpg"
+  },
+  {
+   "title": "Kareem-Abdul-Jabbar Lipofsky (HQ)",
+   "author": "copyright Steve lipofsky www.Basketballphoto.com",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kareem-Abdul-Jabbar_Lipofsky_(HQ).jpg"
+  },
+  {
+   "title": "Kaunas panorama",
+   "author": "Arroww",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kaunas_panorama.jpg"
+  },
+  {
+   "title": "Sporto halė Kaune",
+   "author": "Vilensija",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sporto_halė_Kaune.JPG"
+  },
+  {
+   "title": "Coliseum Transit Center in 1991 - Portland, Oregon",
+   "author": "Steve Morgan",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Coliseum_Transit_Center_in_1991_-_Portland,_Oregon.jpg"
+  },
+  {
+   "title": "RIAN archive 359290 Mikhail Gorbachev",
+   "author": "Yuriy Abramochkin",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_359290_Mikhail_Gorbachev.jpg"
+  },
+  {
+   "title": "Palanga, J. Basanavičiaus gatvė",
+   "author": "Terminator216",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Palanga,_J._Basanavičiaus_gatvė.jpg"
+  },
+  {
+   "title": "Sabonis, kojos protezas 1987.",
+   "author": "Vilensija",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sabonis,_kojos_protezas_1987..jpg"
+  },
+  {
+   "title": "Avramenko25352",
+   "author": "Nikolay Hetman",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Avramenko25352.jpg"
+  },
+  {
+   "title": "Avramenko235235",
+   "author": "Nikolay Hetman",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Avramenko235235.jpg"
+  },
+  {
+   "title": "Avramenkoolymp",
+   "author": "Nikolay Hetman",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Avramenkoolymp.jpg"
+  },
+  {
+   "title": "Memorial Coliseum and Rose Garden arena in 2013",
+   "author": "Steve Morgan",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Memorial_Coliseum_and_Rose_Garden_arena_in_2013.jpg"
+  },
+  {
+   "title": "Chicago Bulls and New Jersey Nets, January 23, 1991",
+   "author": "The Eloquent Peasant",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chicago_Bulls_and_New_Jersey_Nets,_January_23,_1991.jpg"
+  },
+  {
+   "title": "Cazzaro Jordan",
+   "author": "Gapvenezia",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cazzaro_Jordan.jpg"
+  },
+  {
+   "title": "Moda Center at night",
+   "author": "Parker Knight from Portland, Oregon, USA",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Moda_Center_at_night.jpg"
+  },
+  {
+   "title": "Kaunas Sports Hall in Kaunas",
+   "author": "Jugensas",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kaunas_Sports_Hall_in_Kaunas.jpg"
+  },
+  {
+   "title": "Domantas Sabonis (32768447291)",
+   "author": "Keith Allison from Hanover, MD, USA",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Domantas_Sabonis_(32768447291).jpg"
+  },
+  {
+   "title": "Domantas Sabonis",
+   "author": "Ultraslansi",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Domantas_Sabonis.JPG"
+  },
+  {
+   "title": "Naismith Memorial Basketball Hall of Fame",
+   "author": "rizha ubal",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Naismith_Memorial_Basketball_Hall_of_Fame.jpg"
+  },
+  {
+   "title": "Avramenkow523",
+   "author": "Nikolay Hetman",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Avramenkow523.jpg"
+  }
+ ],
+ "free": [
+  {
+   "title": "Bill walton blazers photo",
+   "author": "Portland Trail Blazers",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bill_walton_blazers_photo.jpg"
+  },
+  {
+   "title": "Pete Maravich 1977",
+   "author": "Robert Kingsbury",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Pete_Maravich_1977.jpeg"
+  },
+  {
+   "title": "Bill Walton – Trail Blazers (11)",
+   "author": "Nancy Hogue",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bill_Walton_–_Trail_Blazers_(11).jpeg"
+  },
+  {
+   "title": "Basketball at the 1988 Summer Olympics - URS vs. USA",
+   "author": "Ken Hackman, U.S. Air Force",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Basketball_at_the_1988_Summer_Olympics_-_URS_vs._USA.JPEG"
+  },
+  {
+   "title": "Bill Walton",
+   "author": "Richard Darcey",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bill_Walton.jpeg"
+  },
+  {
+   "title": "Bobby Knight, Duke Chronicle 1980-12-02 page 12",
+   "author": "The Chronicle",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bobby_Knight,_Duke_Chronicle_1980-12-02_page_12.jpg"
+  },
+  {
+   "title": "Hakeem and Jordan",
+   "author": "United Press International",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Hakeem_and_Jordan.jpg"
+  },
+  {
+   "title": "1988-10-09.-Veliavos-iskelimas.-Kaunas-231",
+   "author": "Kunigas Michailas",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:1988-10-09.-Veliavos-iskelimas.-Kaunas-231.jpg"
+  },
+  {
+   "title": "Red Square 1988",
+   "author": "No machine-readable author provided. Collard assumed (based on copyright claims).",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_Square_1988.jpg"
+  },
+  {
+   "title": "David Robinson at 1988 Summer Olympics vs. China 1",
+   "author": "Ken Hackman",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Robinson_at_1988_Summer_Olympics_vs._China_1.JPEG"
+  },
+  {
+   "title": "Dale Brown Basketball Coach 2015 (cropped)",
+   "author": "Airman 1st Class Justin T. Armstrong",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Dale_Brown_Basketball_Coach_2015_(cropped).jpg"
+  },
+  {
+   "title": "Veterans Memorial Coliseum (2) (Portland)",
+   "author": "Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Veterans_Memorial_Coliseum_(2)_(Portland).jpg"
+  },
+  {
+   "title": "Bill Walton – UCLA (1)",
+   "author": "Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bill_Walton_–_UCLA_(1).jpeg"
+  },
+  {
+   "title": "Bill Walton and Jack Ramsay",
+   "author": "Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bill_Walton_and_Jack_Ramsay.jpeg"
+  },
+  {
+   "title": "Bill Walton – Trail Blazers (6)",
+   "author": "Nancy Hogue",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bill_Walton_–_Trail_Blazers_(6).jpeg"
+  },
+  {
+   "title": "Bill Walton – Trail Blazers (9)",
+   "author": "Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bill_Walton_–_Trail_Blazers_(9).jpeg"
+  },
+  {
+   "title": "Bill Walton – Trail Blazers (1)",
+   "author": "Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bill_Walton_–_Trail_Blazers_(1).jpg"
+  },
+  {
+   "title": "Veterans Memorial Coliseum (Portland)",
+   "author": "Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Veterans_Memorial_Coliseum_(Portland).jpg"
+  },
+  {
+   "title": "The Soviet Union 1988 CPA 5960 stamp (Games of the XXIV Olympiad Seoul '1988. Basketball) large resolution cancelled",
+   "author": "USSR Post",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1988_CPA_5960_stamp_(Games_of_the_XXIV_Olympiad_Seoul_'1988._Basketball)_large_resolution_cancelled.jpg"
+  },
+  {
+   "title": "David Robinson at 1988 Summer Olympics vs. China 2",
+   "author": "Ken Hackman",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:David_Robinson_at_1988_Summer_Olympics_vs._China_2.JPEG"
+  },
+  {
+   "title": "Drazen petrovic v usa spain 1986",
+   "author": "Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Drazen_petrovic_v_usa_spain_1986.jpg"
+  },
+  {
+   "title": "Clyde Drexler 01",
+   "author": "University of Houston",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Clyde_Drexler_01.jpg"
+  },
+  {
+   "title": "Clyde Drexler as a Houston Cougars player",
+   "author": "University of Houston",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Clyde_Drexler_as_a_Houston_Cougars_player.jpg"
+  },
+  {
+   "title": "Bill Walton – Trail Blazers (10)",
+   "author": "Unknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Bill_Walton_–_Trail_Blazers_(10).jpeg"
+  },
+  {
+   "title": "John Stockton",
+   "author": "Staff Sgt. Mathew T. Nisotis",
+   "license": "Public domain",
+   "license_url": "",
+   "page": "https://commons.wikimedia.org/wiki/File:John_Stockton.jpg"
+  }
+ ],
+ "naolivres": [
+  {
+   "title": "Arvydas Sabonis with a medal, Soviet national team",
+   "author": "Unknown author, via Eurohoops",
+   "license": "used under fair use for commentary",
+   "license_url": "",
+   "page": "https://www.eurohoops.net/en/trademarks/517656/top-teen-performances-doncic-petrovic-kukoc/4/"
+  },
+  {
+   "title": "Arvydas Sabonis and Rimas Kurtinaitis, Žalgiris Kaunas",
+   "author": "Unknown author, via Baskonistas",
+   "license": "used under fair use for commentary",
+   "license_url": "",
+   "page": "https://www.baskonistas.com/la-historia-del-zalgiris-de-kaunas/"
+  },
+  {
+   "title": "Arvydas Sabonis practicing in Portland",
+   "author": "NBA Photos / Portland Trail Blazers",
+   "license": "used under fair use for commentary",
+   "license_url": "",
+   "page": "https://www.nba.com/blazers/gallery/photos-arvydas-sabonis-through-years"
+  },
+  {
+   "title": "Arvydas Sabonis, Real Madrid, 1994-95",
+   "author": "Real Madrid, via Basket Retro",
+   "license": "used under fair use for commentary",
+   "license_url": "",
+   "page": "https://basket-retro.com/2020/01/08/le-double-double-de-moyenne-darvydas-sabonis-avec-le-real-lors-du-sacre-en-euroligue-94-95/"
+  },
+  {
+   "title": "Arvydas Sabonis is introduced in Portland",
+   "author": "NBA Photos / Portland Trail Blazers",
+   "license": "used under fair use for commentary",
+   "license_url": "",
+   "page": "https://www.nba.com/blazers/gallery/photos-arvydas-sabonis-through-years"
+  },
+  {
+   "title": "Arvydas Sabonis in a Trail Blazers warm-up",
+   "author": "NBA Photos / Portland Trail Blazers",
+   "license": "used under fair use for commentary",
+   "license_url": "",
+   "page": "https://www.nba.com/blazers/gallery/photos-arvydas-sabonis-through-years"
+  },
+  {
+   "title": "Arvydas Sabonis against the Chicago Bulls",
+   "author": "NBA Photos / Portland Trail Blazers",
+   "license": "used under fair use for commentary",
+   "license_url": "",
+   "page": "https://www.nba.com/blazers/gallery/photos-arvydas-sabonis-through-years"
+  },
+  {
+   "title": "Arvydas Sabonis, profile",
+   "author": "NBA Photos / Portland Trail Blazers",
+   "license": "used under fair use for commentary",
+   "license_url": "",
+   "page": "https://www.nba.com/blazers/gallery/photos-arvydas-sabonis-through-years"
+  },
+  {
+   "title": "Arvydas Sabonis on the Trail Blazers bench",
+   "author": "NBA Photos / Portland Trail Blazers",
+   "license": "used under fair use for commentary",
+   "license_url": "",
+   "page": "https://www.nba.com/blazers/gallery/photos-arvydas-sabonis-through-years"
+  },
+  {
+   "title": "Arvydas Sabonis with his family",
+   "author": "NBA Photos / Portland Trail Blazers",
+   "license": "used under fair use for commentary",
+   "license_url": "",
+   "page": "https://www.nba.com/blazers/gallery/photos-arvydas-sabonis-through-years"
+  },
+  {
+   "title": "Bill Walton and Arvydas Sabonis on the Hall of Fame stage, August 12, 2011",
+   "author": "AP, via NBC Sports",
+   "license": "used under fair use for commentary",
+   "license_url": "",
+   "page": "https://www.nbcsports.com/nba/news/the-long-strange-trip-of-arvydas-sabonis"
+  }
+ ],
+ "stock": [],
+ "ai_scenes": 93,
+ "thumb_credits": [
+  "Thumbnail: AI-generated portraits of Arvydas Sabonis and Bill Walton, made for this video. They are not photographs."
+ ],
+ "sources": [
+  "Jonathan Abrams, \"Arvydas Sabonis' Long, Strange Trip\", Grantland, August 29, 2011: https://grantland.com/features/arvydas-sabonis-long-strange-trip/",
+  "Jack McCallum, Sports Illustrated, August 11, 2011: https://www.si.com/more-sports/2011/08/11/arvydas-sabonishof",
+  "Ben Golliver, Blazer's Edge, transcript of the Hall of Fame speech, August 12, 2011: https://www.blazersedge.com/2011/8/12/2360426/arvydas-sabonis-naismith-hall-of-fame-induction-speech-transcript",
+  "NBA.com (Trail Blazers), \"Arvydas Sabonis Returns To Rip City\", July 28, 2011: https://www.nba.com/blazers/news/arvydas_sabonis_returns__rip_2011_07_28.html",
+  "NBA.com, Legends profile, Bill Walton: https://www.nba.com/news/history-nba-legend-bill-walton",
+  "Basketball-Reference, player pages: https://www.basketball-reference.com/players/s/sabonar01.html (Arvydas Sabonis), https://www.basketball-reference.com/players/w/waltobi01.html (Bill Walton), https://www.basketball-reference.com/players/s/sabondo01.html (Domantas Sabonis)",
+  "LRT, \"Lithuania's basketball legend Sabonis turns 60\", December 21, 2024: https://www.lrt.lt/en/news-in-english/19/2442980/lithuania-s-basketball-legend-sabonis-turns-60-key-moments-in-his-career",
+  "UPI, Soviet Union at Indiana, November 15, 1982: https://www.upi.com/Archives/1982/11/15/A-talented-Soviet-Union-national-basketball-team-showed-Indiana/7238406184400/",
+  "Luke Winn, Sports Illustrated, \"The Old College Try\": https://louisgubitosi.com/sports-illustrated/old-college-try/",
+  "UPI, June 19, 1987: https://www.upi.com/Archives/1987/06/19/Arvidas-Sabonis-the-leading-scorer-and-rebounder-on-the/9683551073600/",
+  "UPI, August 25, 1987: https://www.upi.com/Archives/1987/08/25/Arvidas-Sabonis-star-center-of-the-Soviet-national-basketball/2272556862400/",
+  "AP in the Deseret News, August 30, 1988: https://www.deseret.com/1988/8/30/18776848/soviet-sabonis-said-to-be-fit-to-play-in-olympics/",
+  "AP in The Harvard Crimson, Olympic semifinal, September 28, 1988: https://www.thecrimson.com/article/1988/9/28/soviet-cagers-slamdunk-us-pseoul-south/",
+  "UPI, Olympic semifinal, September 28, 1988: https://www.upi.com/Archives/1988/09/28/The-United-States-slipped-another-rung-Wednesday-on-the/5037591422400/",
+  "AP in The Spokesman-Review, Chicago at Portland, November 28, 1995: https://www.spokesman.com/stories/1995/nov/28/jordan-steals-potential-win-from-blazers/",
+  "The Spokesman-Review, December 22, 1995: https://www.spokesman.com/stories/1995/dec/22/sabonis-can-still-shoot-but-missed-title-shot/",
+  "Doug Robinson, Deseret News, May 4, 1996: https://www.deseret.com/1996/5/4/19240276/what-ifs-abound-when-contemplating-sabonis/",
+  "Loren Jorgensen, Deseret News, December 28, 1997: https://www.deseret.com/1997/12/28/19353868/even-gimpy-sabonis-is-one-of-nba-s-best/",
+  "ESPN, box score, Portland at Dallas, game seven, May 4, 2003: https://www.espn.com/nba/boxscore/_/gameId/230504006",
+  "Wikipedia: https://en.wikipedia.org/wiki/Arvydas_Sabonis, https://en.wikipedia.org/wiki/BC_%C5%BDalgiris, https://en.wikipedia.org/wiki/Domantas_Sabonis"
+ ],
+ "extra_lines": [
+  "The documents, quote cards and charts shown on screen are graphics made for this video, not scans of real papers.",
+  "Maps: Natural Earth (public domain).",
+  "Fonts: Cinzel, Oswald and Playfair Display (SIL Open Font License).",
+  "Sound effects and image textures (grain, dust, scratches, tape noise) were generated for this video."
+ ]
+}
